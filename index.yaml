@@ -43,6 +43,18 @@ entries:
     urls:
     - https://oicr-devops.github.io/helm-charts-repo/dac-mongo-backup-0.3.0.tgz
     version: 0.3.0
+  envoy-resources:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-01T17:30:44.315344331Z"
+    description: Create Envoy Gateway resources (EnvoyProxy, GatewayClass, Gateway,
+      SecurityPolicy)
+    digest: 094bf15acc86a48ca169a0a93394deda51b52a6e444768ac569fb3c71f2cf678
+    name: envoy-resources
+    type: application
+    urls:
+    - https://oicr-devops.github.io/helm-charts-repo/envoy-resources-0.1.0.tgz
+    version: 0.1.0
   etcd-backup:
   - apiVersion: v2
     appVersion: 3.6.15
@@ -461,4 +473,4 @@ entries:
     urls:
     - https://oicr-devops.github.io/helm-charts-repo/vso-resources-0.1.0.tgz
     version: 0.1.0
-generated: "2026-09-25T19:51:29.990166987Z"
+generated: "2026-12-01T17:30:44.313716396Z"
