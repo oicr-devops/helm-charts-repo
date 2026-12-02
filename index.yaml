@@ -46,6 +46,17 @@ entries:
   envoy-resources:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-12-02T17:46:18.873122542Z"
+    description: Create Envoy Gateway resources (EnvoyProxy, GatewayClass, Gateway,
+      SecurityPolicy)
+    digest: 96c40e7aaa082269e5fd3fe33af1847c4dcc93d813442fd85840e760ea278806
+    name: envoy-resources
+    type: application
+    urls:
+    - https://oicr-devops.github.io/helm-charts-repo/envoy-resources-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-12-01T19:14:44.404153387Z"
     description: Create Envoy Gateway resources (EnvoyProxy, GatewayClass, Gateway,
       SecurityPolicy)
@@ -484,4 +495,4 @@ entries:
     urls:
     - https://oicr-devops.github.io/helm-charts-repo/vso-resources-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-01T19:14:44.402278411Z"
+generated: "2026-12-02T17:46:18.871535599Z"
